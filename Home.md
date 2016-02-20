@@ -1,4 +1,4 @@
-This is summary of final project for my Artificial Neural Networks course, which I took last semester. A few students (including me) were suggested to learn more about Long Short Term Memory networks and do a little research on them, as a final task. I got interested and decided to take up the challenge.
+This is a summary of the final project for my Artificial Neural Networks course, which I took last semester. A few students (including me) were suggested to learn more about Long Short Term Memory networks and do a little research on them, as a final task. I got interested and decided to take up the challenge.
 
 #Introduction
 Long Short Term Memory (or LSTM) network is a type of Recurrent Neural Networks, where we introduce memory cell. Check out [this article](http://colah.github.io/posts/2015-08-Understanding-LSTMs/) for excellent and very illustrative introduction to LSTM. 
