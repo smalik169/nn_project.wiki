@@ -28,6 +28,6 @@ Two generating methods were used:
 2. First one is randomly placed in the first half of the sequence and the second one is randomly placed in the second half of the sequence.
 
 #Results
-With use of the first generating method (with projection to [0,1]), curriculum learning (lengths between 10 and 200) the net achieved result presented on graph below, each test batch contained 2000 examples:
+With use of the first generating method (with projection to [0,1]), curriculum learning (lengths between 10 and 200) the net achieved result presented on graph below, each test batch contained 2000 examples (Y-axis: mean square error, X-axis: length of sequences in a batch):
 
-![ddd](https://github.com/smalik169/nn_project/blob/master/curriculum.png)
+![](https://github.com/smalik169/nn_project/blob/master/curriculum.png))
