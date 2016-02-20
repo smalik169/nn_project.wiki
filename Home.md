@@ -51,7 +51,7 @@ After fixing error bound in adding problem (without projection), model with use 
 ###Without curriculum
 Section refers to [this code](https://github.com/smalik169/nn_project/blob/master/LSTM_addition.ipynb).
 
-This is much more difficult. I have tried train LSTM net without curriculum on sequences of length 100. Only after 14000 iteration it broke the base line (however significantly). Learning in this case is very slow. After 14000th iteration to 30000th there was no significant improvement. Model makes reasonably good answers to sequences of length close to length of those it was trained on. Network does not generalize well:
+This is much more difficult. I have tried train LSTM net without curriculum on sequences of length 100. Only after 14000 iteration it broke the base line (however significantly). Learning in this case is very slow. After 14000th iteration to 30000th there was no significant improvement. Model makes reasonably good answers to sequences of length close to length of those it was trained on. Network does not generalize well; each test batch contained 200 examples (Y-axis: mean square error, X-axis: length of sequences in a batch):
 
 ![](https://github.com/smalik169/nn_project/blob/master/addition3.png)
 ![](https://github.com/smalik169/nn_project/blob/master/addition4.png)
