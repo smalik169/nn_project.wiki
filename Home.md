@@ -23,6 +23,7 @@ It turns out that it easier to train network not to return sum of two numbers bu
 Baseline to beat for mean square error would be 0.167 for addition of two numbers or 0.04 for their average. Those are variances of sum or average (i.e. mean square error of that sum is equal to 1) of two i.i.d. variables from uniform distribution on the interval [0,1], respectively.
 
 Two generating methods were used:
+
 1. Both ones are in the first half of the sequence and the first is within the first 0.1 length of a sequence.
 2. First one is randomly placed in the first half of the sequence and the second one is randomply placed in the second half of the sequence.
 
