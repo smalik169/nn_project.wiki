@@ -12,3 +12,10 @@ My research is based on code provided by my professor, Jan Chorowski.
 The ultimate goal would be getting rid of curriculum. A desire is to have a framework that we can use with problems where we cannot introduce curriculum learning.
 
 I've made an attempt to achieve this as well as improve curriculum model.
+
+#My experiments
+When I understood how this particular architecture works I started tweaking with parameters to get the notion what is the response to them.
+
+As suggested on the lecture by Lukasz Kaiser, in order to 'seal' gates I substituted sigmoid(x) with 1.2sigmoid(x) - 0.1. It turned out to be a major breakthrough. Such change boosted learning process so that it would finish in less than 20000 iterations. It seems that this 'sealing' improves generalization as well.
+
+It turns out that it easier to train network not to return sum of two numbers but its projection on the interval [0,1]. In our case its just average of those two numbers to be added.
