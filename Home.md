@@ -24,9 +24,5 @@ Baseline to beat for mean square error would be 0.167 for addition of two number
 
 Two generating methods were used:
 
-1.     Both ones are in the first half of the sequence and the first is within the first 0.1 length of a sequence.
-2.     First one is randomly placed in the first half of the sequence and the second one is randomply placed in the second half of the sequence.
-
-1. a
-2. b
-3. c
+1. Both ones are in the first half of the sequence and the first is within the first 0.1 length of a sequence.
+2. First one is randomly placed in the first half of the sequence and the second one is randomply placed in the second half of the sequence.
