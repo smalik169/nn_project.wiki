@@ -29,7 +29,7 @@ Two generating methods were used:
 1. Both ones are in the first half of the sequence and the first is within the first 0.1 length of a sequence.
 2. First one is randomly placed in the first half of the sequence and the second one is randomly placed in the second half of the sequence.
 
-In all experiments I used single layer LSTM network with 128 hidden neurons (as in [here](http://arxiv.org/pdf/1511.06464v2.pdf)), however intuitively we don't so many neurons.
+In all experiments I used single layer LSTM network with 128 hidden neurons (as in [here](http://arxiv.org/pdf/1511.06464v2.pdf)), however intuitively we don't need so many neurons.
 
 #Results
 ###Curriculum learning
