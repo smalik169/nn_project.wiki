@@ -49,6 +49,8 @@ After fixing error bound in adding problem (without projection), model with use 
 ![](https://github.com/smalik169/nn_project/blob/master/curriculum2.png)
 
 ###Without curriculum
+Section refers to [this code](https://github.com/smalik169/nn_project/blob/master/LSTM_addition.ipynb).
+
 This is much more difficult. I have tried train LSTM net without curriculum on sequences of length 100. Only after 14000 iteration it broke the base line (however significantly). 
 
 
