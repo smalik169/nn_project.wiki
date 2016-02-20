@@ -35,3 +35,8 @@ With use of the first generating method (with projection to [0,1]), curriculum l
 ![](https://github.com/smalik169/nn_project/blob/master/curriculum.png)
 
 As we can see our model generalized for much longer sequences.
+
+
+After fixing error bound in adding problem (without projection), model with use of the second generating method learns comparably fast. I hoped that maybe this net would generalize so that in problem of adding more that two numbers it would return satisfying results. Unfortunately no such thing happened. However, as previously, it generalized to fit under the baseline for longer sequences:
+
+![](https://github.com/smalik169/nn_project/blob/master/curriculum_add.png)
