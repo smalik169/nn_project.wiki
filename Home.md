@@ -58,4 +58,4 @@ This is much more difficult. I have tried train LSTM net without curriculum on s
 
 #Conclusions
 With curriculum adding problem is moderately easy (with gate sealing). It also generalizes over longer sequences which is good. However, I thing there is still room for improvement (possibly better choice of parameters e.g. learning rate).
-On the other side, there is a lot of to do in order to completely and effectively get rid of curriculum learning (as long as it is possible with this architecture).  
+On the other side, there is a lot of to do in order to completely and effectively get rid of curriculum learning (as long as it is possible with this architecture). Some thoughts to implements in the (near) future are: try to learn it for much longer time (number of iterations), introduce sequences o different length (e.g. 100,150,200 elements). Instead of curriculum use 'curriculum' on place of last one in the sequence (i.e. initially ones are placed in some prefix of the sequence).
