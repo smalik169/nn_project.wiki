@@ -36,7 +36,9 @@ With use of the first generating method (with projection to [0,1]), curriculum l
 ![](https://github.com/smalik169/nn_project/blob/master/curriculum.png)
 
 As we can see our model generalized for much longer sequences.
----
+
+***
+
 Section refers to [this code](https://github.com/smalik169/nn_project/blob/master/LSTM_addition_curriculum.ipynb).
 
 
