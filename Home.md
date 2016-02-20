@@ -25,6 +25,7 @@ Baseline to beat for mean square error would be 0.167 for addition of two number
 Two generating methods were used:
 
 1. Both ones are in the first half of the sequence and the first is within the first 0.1 length of a sequence.
-2. First one is randomly placed in the first half of the sequence and the second one is randomply placed in the second half of the sequence.
+2. First one is randomly placed in the first half of the sequence and the second one is randomly placed in the second half of the sequence.
 
-With use of the first generating
+#Results
+With use of the first generating method (with projection to [0,1]), curriculum learning (lengths between 10 and 200) the net achieved result presented on graph below
