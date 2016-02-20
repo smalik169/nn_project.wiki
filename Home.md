@@ -29,4 +29,5 @@ Two generating methods were used:
 
 #Results
 With use of the first generating method (with projection to [0,1]), curriculum learning (lengths between 10 and 200) the net achieved result presented on graph below, each test batch contained 2000 examples:
+
 ![Y-axis: mean square error, X-axis: length of sequences in a batch](https://github.com/smalik169/nn_project/blob/master/curriculum.png)
