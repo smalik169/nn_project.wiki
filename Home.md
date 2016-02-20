@@ -26,3 +26,4 @@ Two generating methods were used:
 
 1. Both ones are in the first half of the sequence and the first is within the first 0.1 length of a sequence.
 2. First one is randomly placed in the first half of the sequence and the second one is randomply placed in the second half of the sequence.
+
