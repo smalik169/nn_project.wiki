@@ -53,8 +53,8 @@ Section refers to [this code](https://github.com/smalik169/nn_project/blob/maste
 
 This is much more difficult. I have tried train LSTM net without curriculum on sequences of length 100. Only after 14000 iteration it broke the base line (however significantly). Learning in this case is very slow. After 14000th iteration to 30000th there was no significant improvement. Model makes reasonably good answers to sequences of length close to length of those it was trained on. Network does not generalize well:
 
-![](https://github.com/smalik169/nn_project/blob/master/curriculum3.png)
-![](https://github.com/smalik169/nn_project/blob/master/curriculum4.png)
+![](https://github.com/smalik169/nn_project/blob/master/addition3.png)
+![](https://github.com/smalik169/nn_project/blob/master/addition4.png)
 
 #Conclusions
 With curriculum adding problem is moderately easy (with gate sealing). It also generalizes over longer sequences which is good. However, I thing there is still room for improvement (possibly better choice of parameters e.g. learning rate).
