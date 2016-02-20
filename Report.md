@@ -11,6 +11,6 @@ My research is based on code provided by my professor, Jan Chorowski.
 #Goals
 The ultimate goal would be getting rid of curriculum. A desire is to have a framework that we can use with problems where we cannot introduce curriculum learning.
 
-I've made an attempt to achieve this as well as improve improve curriculum model.
+I've made an attempt to achieve this as well as improve curriculum model.
 
  
