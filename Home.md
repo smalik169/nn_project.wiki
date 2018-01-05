@@ -1,19 +1,19 @@
 This is a summary of the final project for my Artificial Neural Networks course, which I took last semester. A few students (including me) were suggested to learn more about Long Short Term Memory networks and do a little research on them, as a final task. I got interested and decided to take up the challenge.
 
-#Introduction
+# Introduction
 Long Short Term Memory (or LSTM) network is a type of Recurrent Neural Networks, where we introduce memory cell. Check out [this article](http://colah.github.io/posts/2015-08-Understanding-LSTMs/) for excellent and very illustrative introduction to LSTM. 
 
-#Problem
+# Problem
 I worked on adding problem (tackled [here](http://arxiv.org/pdf/1511.06464v2.pdf) or [here](http://papers.nips.cc/paper/1215-lstm-can-solve-hard-long-time-lag-problems.pdf)), where input is a sequence of pairs. First component is a real number from the interval [0,1] and the second component is 0 or 1. Exactly two elements are marked with 1. Desired output is the sum of those elements marked with ones.
 
 My research is based on code provided by my professor, Jan Chorowski.
 
-#Goals
+# Goals
 The ultimate goal would be getting rid of curriculum. A desire is to have a framework that we can use with problems where we cannot introduce curriculum learning.
 
 I've made an attempt to achieve this as well as improve curriculum model.
 
-#My experiments
+# My experiments
 When I understood how this particular architecture works I started tweaking with parameters to get the notion what is the response to them.
 
 As suggested on the lecture by Lukasz Kaiser, in order to 'seal' gates I substituted sigmoid(x) with 1.2sigmoid(x) - 0.1. It helps with gates saturation when it should be either 0 or 1. It turned out to be a major breakthrough. Such change boosted learning process so that it would finish in less than 20000 iterations. It seems that this 'sealing' improves generalization as well.
@@ -31,8 +31,8 @@ Two generating methods were used:
 
 In all experiments I used single layer LSTM network with 128 hidden neurons (as in [here](http://arxiv.org/pdf/1511.06464v2.pdf)), however intuitively we don't need so many neurons.
 
-#Results
-###Curriculum learning
+# Results
+### Curriculum learning
 Section refers to [this code](https://github.com/smalik169/nn_project/blob/master/LSTM_projected_addition_curriculum.ipynb).
 
 With use of the first generating method (with projection to [0,1]), curriculum learning (lengths between 10 and 200) the net achieved result presented in semilogarithmic graph below, each test batch contained 2000 examples (Y-axis: mean square error, X-axis: length of sequences in a batch):
@@ -58,7 +58,7 @@ This is much more difficult. I have tried train LSTM net without curriculum on s
 ![](https://github.com/smalik169/nn_project/blob/master/addition3.png)
 ![](https://github.com/smalik169/nn_project/blob/master/addition4.png)
 
-#Conclusions
+# Conclusions
 With curriculum adding problem is moderately easy (with gate sealing). It also generalizes over longer sequences which is good. However, I thing there is still room for improvement (possibly better choice of parameters e.g. learning rate).
 
 On the other side, there is a lot of to do in order to completely and effectively get rid of curriculum learning (as long as it is possible with this architecture). Some thoughts to implements in the (near) future are: try to learn it for much longer time (number of iterations), introduce sequences o different length (e.g. 100,150,200 elements). Instead of curriculum use 'curriculum' on place of last one in the sequence (i.e. initially ones are placed in some prefix of the sequence).
